@@ -257,20 +257,13 @@ const script_direct: array<number, {[string]: string | boolean}> = {
         skip_autoexec = false,
         fully_free = false,
         premium_only = false,
-	};[10512942223] = { -- Anime Zero
-        name = "animezero",
-        have_addon = false,
-        force_autoexec = true,
-        skip_autoexec = false,
-        fully_free = false,
-        premium_only = false,
-	};[10708913337] = { -- Anime Dice
-        name = "animedice",
+	};[1451439645] = { -- King Legacy
+        name = "kinglegacy",
         have_addon = false,
         force_autoexec = false,
         skip_autoexec = false,
         fully_free = false,
-        premium_only = false,
+        premium_only = true,
 	};
 }
 
