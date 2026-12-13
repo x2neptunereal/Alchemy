@@ -270,7 +270,7 @@ const script_direct: array<number, {[string]: string | boolean}> = {
         force_autoexec = false,
         skip_autoexec = false,
         fully_free = false,
-        premium_only = true,
+        premium_only = false,
 	};
 }
 
